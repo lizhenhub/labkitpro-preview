@@ -1,6 +1,7 @@
 User-Agent: *
 Allow: /
 Disallow: /resources/_skeleton/
+Disallow: /api/
 
 User-Agent: OAI-SearchBot
 Allow: /
@@ -23,4 +24,3 @@ Allow: /
 User-Agent: Googlebot
 Allow: /
 
-Sitemap: https://labkitpro.com/sitemap.xml
